@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portofolio digital siswa Kelas X PPLG — identitas, keahlian, karya game, pengalaman, dan kontak.">
+  <meta name="theme-color" content="#7FB3FF">
+  <title>Portofolio Digital — Kelas X PPLG</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-texture" aria-hidden="true"></div>
+  <div class="bg-char" aria-hidden="true"><img src="assets/char-background-1.png" alt=""></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <a class="skip" href="#main"><span data-i18n="skip">Lewati ke konten</span></a>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="brand" href="#home" aria-label="Kembali ke beranda">
+        <span class="brand__mark" aria-hidden="true">[A]</span>
+        <span class="brand__text"><b id="brandName">[Ardha]</b><i>/pplg</i></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#home"><span>01</span><span data-i18n="navHome">Beranda</span></a>
+        <a href="#about"><span>02</span><span data-i18n="navAbout">Tentang</span></a>
+        <a href="#skills"><span>03</span><span data-i18n="navSkills">Keahlian</span></a>
+        <a href="#projects"><span>04</span><span data-i18n="navProjects">Proyek</span></a>
+        <a href="#experience"><span>05</span><span data-i18n="navExperience">Pengalaman</span></a>
+        <a href="#certificates"><span>06</span><span data-i18n="navCertificates">Sertifikat</span></a>
+        <a href="#contact"><span>07</span><span data-i18n="navContact">Kontak</span></a>
+        <a href="#game"><span>08</span><span data-i18n="navGame">Game</span></a>
+      </nav>
+
+      <div class="nav__tools">
+        <button class="icon-btn" id="langToggle" type="button" aria-label="Ganti bahasa" title="Ganti bahasa">ID</button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema" title="Ganti tema">◐</button>
+        <button class="icon-btn icon-btn--menu" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+    <div class="nav__progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section class="section hero" id="home" aria-labelledby="heroTitle">
+      <div class="wrap hero__grid">
+        <div class="hero__copy" data-reveal>
+          <p class="eyebrow"><span class="dot"></span><span data-i18n="heroKicker">Portofolio Digital · Kelas X PPLG</span></p>
+          <h1 id="heroTitle"><span id="heroName">Azwa Aulia Ardhani.</span></h1>
+          <p class="hero__roles" id="heroRoles"></p>
+          <p class="hero__intro" id="heroIntro" data-text></p>
+          <div class="hero__actions">
+            <a class="btn btn--accent" href="#projects"><span data-i18n="heroCtaProjects">Lihat karya</span><span aria-hidden="true">↗</span></a>
+            <a class="btn btn--line" href="#contact"><span data-i18n="heroCtaContact">Hubungi aku</span><span aria-hidden="true">→</span></a>
+          </div>
+          <dl class="hero__stats" id="heroStats"></dl>
+        </div>
+
+        <figure class="hero__portrait" data-reveal>
+          <div class="hero__portrait-frame">
+            <img src="assets/foto-formal.png" alt="Foto profil" width="520" height="600">
+          </div>
+          <figcaption>
+            <span data-i18n="portraitCaption">Foto profil</span>
+            <span class="mono">/ 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="hero__ticker" aria-hidden="true">
+        <div class="hero__ticker-track">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Scratch</span><span>Figma</span><span>Git</span>
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Scratch</span><span>Figma</span><span>Git</span>
+        </div>
+      </div>
+      <div class="wrap"><div class="focus" id="focusStrip"></div></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="aboutTitle" data-num="02">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <span class="section-head__num">02</span>
+          <div>
+            <p class="eyebrow" data-i18n="aboutKicker">Perkenalan</p>
+            <h2 id="aboutTitle" data-i18n="aboutTitle" data-text>Tentang Saya</h2>
+          </div>
+        </header>
+
+        <div class="about__grid">
+          <div class="card card--soft about__bio" data-reveal>
+            <h3 data-i18n="aboutBioLabel">Deskripsi diri</h3>
+            <p id="aboutText" data-text></p>
+            <p class="mini-note" data-i18n="aboutPrivacy">Data pribadi sensitif sengaja tidak ditampilkan.</p>
+          </div>
+          <dl class="about__facts" id="aboutFacts" data-reveal></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--tint" id="skills" aria-labelledby="skillsTitle" data-num="03">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <span class="section-head__num">03</span>
+          <div>
+            <p class="eyebrow" data-i18n="skillsKicker">Apa yang bisa saya lakukan</p>
+            <h2 id="skillsTitle" data-i18n="skillsTitle" data-text>Keahlian</h2>
+          </div>
+        </header>
+        <div class="skills__grid">
+          <div class="card" data-reveal>
+            <h3><span class="tag">01</span><span data-i18n="skillsTechnical">Keahlian Teknis</span></h3>
+            <ul class="skill-list" id="technicalSkills"></ul>
+          </div>
+          <div class="card" data-reveal>
+            <h3><span class="tag">02</span><span data-i18n="skillsSoft">Keahlian Nonteknis</span></h3>
+            <ul class="skill-list" id="softSkills"></ul>
+          </div>
+        </div>
+        <p class="mini-note" data-i18n="skillsNote">Persentase adalah contoh — sesuaikan dengan kemampuanmu sejujurnya.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projectsTitle" data-num="04">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <span class="section-head__num">04</span>
+          <div>
+            <p class="eyebrow" data-i18n="projectsKicker">Karya pilihan</p>
+            <h2 id="projectsTitle" data-i18n="projectsTitle" data-text>Proyek / Karya</h2>
+            <p class="lead" data-i18n="projectsSub" data-text>Cari judul atau teknologi, lalu saring berdasarkan kategori.</p>
+          </div>
+        </header>
+
+        <div class="toolbar" data-reveal>
+          <label class="search">
+            <span aria-hidden="true">⌕</span>
+            <input id="projectSearch" type="search" autocomplete="off" aria-label="Cari proyek" data-i18n-placeholder="searchPlaceholder" placeholder="Cari proyek…">
+          </label>
+          <div class="filters" id="projectFilters" role="group" aria-label="Filter kategori"></div>
+        </div>
+
+        <div class="projects__grid" id="projectGrid"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <p data-i18n="noResults">Tidak ada proyek yang cocok.</p>
+          <button class="btn btn--line btn--sm" id="resetFilters" type="button" data-i18n="reset">Atur ulang</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--tint" id="experience" aria-labelledby="experienceTitle" data-num="05">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <span class="section-head__num">05</span>
+          <div>
+            <p class="eyebrow" data-i18n="expKicker">Pengalaman & aktivitas</p>
+            <h2 id="experienceTitle" data-i18n="expTitle" data-text>Pengalaman</h2>
+          </div>
+        </header>
+        <ol class="timeline" id="timeline" data-reveal></ol>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="certificates" aria-labelledby="certificatesTitle" data-num="06">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <span class="section-head__num">06</span>
+          <div>
+            <p class="eyebrow" data-i18n="certKicker">Pendidikan & bukti kompetensi</p>
+            <h2 id="certificatesTitle" data-i18n="certTitle" data-text>Pendidikan & Sertifikat</h2>
+          </div>
+        </header>
+        <div class="cert__layout">
+          <article class="card school-card" data-reveal>
+            <span class="tag" data-i18n="schoolLabel">Sekolah</span>
+            <h3 id="schoolName"></h3>
+            <p id="schoolMajor"></p>
+            <p class="mono" id="schoolYear"></p>
+          </article>
+          <div class="cert__grid" id="certGrid"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--accent" id="contact" aria-labelledby="contactTitle" data-num="07">
+      <div class="wrap contact__grid">
+        <div data-reveal>
+          <header class="section-head section-head--plain">
+            <span class="section-head__num">07</span>
+            <div>
+              <p class="eyebrow" data-i18n="contactKicker">Yuk, ngobrol</p>
+              <h2 id="contactTitle" data-i18n="contactTitle" data-text>Kontak</h2>
+              <p class="lead" data-i18n="contactLead" data-text>Halo! Aku senang jika kamu menghubungiku untuk kolaborasi, pertanyaan, atau sekadar salam.</p>
+            </div>
+          </header>
+          <div class="contact__links" id="contactLinks"></div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate data-reveal>
+          <h3 data-i18n="formTitle">Kirim pesan</h3>
+          <label>
+            <span data-i18n="formName">Nama *</span>
+            <input name="name" id="formName" required minlength="2" maxlength="48" autocomplete="name">
+          </label>
+          <label>
+            <span data-i18n="formEmail">Email *</span>
+            <input name="email" id="formEmail" type="email" required autocomplete="email">
+          </label>
+          <label>
+            <span data-i18n="formMessage">Pesan * <small data-i18n="formMin">(minimal 12 karakter)</small></span>
+            <textarea name="message" id="formMessage" required minlength="12" maxlength="420" rows="5"></textarea>
+          </label>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <button class="btn btn--dark" type="submit"><span data-i18n="formSubmit">Kirim pesan</span><span aria-hidden="true">↗</span></button>
+          <p class="mini-note" data-i18n="formNote">Demo: pesan hanya tersimpan di perangkat ini. Untuk balasan, gunakan tautan email di atas.</p>
+        </form>
+      </div>
+    </section>
+    <!-- GAME -->
+    <section class="section section--tint game-section" id="game" aria-labelledby="gameHeading" data-num="08">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <span class="section-head__num">08</span>
+          <div>
+            <p class="eyebrow"><span class="dot"></span><span data-i18n="gameKicker">Istirahat sejenak</span></p>
+            <h2 id="gameHeading" data-i18n="gameTitle" data-text>Tangkap Bug</h2>
+            <p class="lead" data-i18n="gameLead" data-text>Satu mini-game kecil: tangkap bug yang muncul sebelum waktu habis.</p>
+          </div>
+        </header>
+        <div class="game-panel" data-reveal>
+          <div class="game__hud">
+            <span><span data-i18n="gameScore">Skor</span> <b id="gameScore">00</b></span>
+            <span><span data-i18n="gameBest">Terbaik</span> <b id="gameBest">00</b></span>
+            <span><span data-i18n="gameTime">Waktu</span> <b id="gameTime">20</b>s</span>
+          </div>
+          <div class="game__arena" id="gameArena" role="group" aria-label="Area permainan">
+            <p class="game__idle" id="gameIdle" data-i18n="gameIdle">Tekan mulai, lalu tangkap bug yang muncul.</p>
+          </div>
+          <div class="game__foot">
+            <p class="mini-note" data-i18n="gameHint">Klik atau tekan Enter saat bug muncul. Klik kosong mengurangi skor.</p>
+            <button class="btn btn--accent btn--sm" id="gameStart" type="button" data-i18n="gameStart">Mulai</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <a class="brand brand--footer" href="#top">
+            <span class="brand__mark" aria-hidden="true">[N]</span>
+            <span class="brand__text"><b id="footerName">[NAMA LENGKAP]</b><i>/pplg</i></span>
+          </a>
+          <p class="footer__tagline" id="footerRole"></p>
+        </div>
+        <div class="footer__quick">
+          <button class="btn btn--line btn--sm" id="cvButton" type="button"><span data-i18n="cv">Unduh CV</span><span aria-hidden="true">↓</span></button>
+        </div>
+      </div>
+
+      <div class="footer__cols">
+        <div>
+          <h3 data-i18n="footerIndex">Indeks</h3>
+          <a href="#home">01 — <span data-i18n="navHome">Beranda</span></a>
+          <a href="#about">02 — <span data-i18n="navAbout">Tentang</span></a>
+          <a href="#skills">03 — <span data-i18n="navSkills">Keahlian</span></a>
+          <a href="#projects">04 — <span data-i18n="navProjects">Proyek</span></a>
+          <a href="#experience">05 — <span data-i18n="navExperience">Pengalaman</span></a>
+          <a href="#certificates">06 — <span data-i18n="navCertificates">Sertifikat</span></a>
+          <a href="#contact">07 — <span data-i18n="navContact">Kontak</span></a>
+          <a href="#game">08 — <span data-i18n="navGame">Game</span></a>
+        </div>
+        <div>
+          <h3 data-i18n="footerElsewhere">Di tempat lain</h3>
+          <a id="footerEmail" href="#">Email</a>
+          <a id="footerGithub" href="#" target="_blank" rel="noopener">GitHub</a>
+          <a id="footerLinkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div>
+          <h3 data-i18n="footerColophon">Colophon</h3>
+          <p id="colophonText"></p>
+        </div>
+        <div>
+          <h3 data-i18n="footerMeta">Metode</h3>
+          <p class="mono" id="localTime">--:--:-- WITA</p>
+          <p data-i18n="footerBuilt">Dibuat dengan HTML, CSS, dan JavaScript.</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> — <span id="footerNameBottom">[NAMA LENGKAP]</span>. <span data-i18n="footerRights">Seluruh hak cipta dilindungi.</span></p>
+        <a href="#top" class="mono" id="backToTop">↑ <span data-i18n="backToTop">Kembali ke atas</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail proyek -->
+  <dialog class="dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <div class="dialog__card">
+      <div class="dialog__head">
+        <span class="tag mono" id="dialogIndex">01</span>
+        <button class="icon-btn" id="projectClose" type="button" aria-label="Tutup detail proyek">✕</button>
+      </div>
+      <div class="dialog__body" id="dialogBody"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
